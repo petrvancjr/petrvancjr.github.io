@@ -3,148 +3,91 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Petr Vanc | Personal Profile</title>
+    <title>Petr Vanc · Robot Learning &amp; Interaction</title>
+    <meta name="description" content="Petr Vanc, postdoctoral researcher at CIIRC CTU Prague. Robot learning from demonstration and instructing robots with speech and hand gestures.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..900&family=Schibsted+Grotesk:wght@400..900&display=swap">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <main class="profile-container">
-        <aside class="photo-placeholder">
-            <div class="sidebar-sticky">
-                <img class="photo" src="photograph.jpg" alt="Portrait of Petr Vanc">
+<div class="wrap">
+    <header class="head">
+        <a class="brand" href="index.html">
+            <span class="who">Petr Vanc</span>
+            <span class="tag">Researcher at CIIRC CTU</span>
+        </a>
+        <nav>
+            <a href="index.html" aria-current="page">Home</a>
+            <a href="research.html">Research</a>
+            <a href="bio.html">Bio</a>
+        </nav>
+    </header>
 
-                <div class="sidebar-card">
-                    <p class="sidebar-label">Research areas</p>
-                    <ul class="sidebar-list">
-                        <li>Human–robot interaction</li>
-                        <li>Robot learning from demonstration</li>
-                        <li>Gesture-based interaction</li>
-                        <li>Vision for manipulation</li>
-                    </ul>
+    <main>
+        <section class="hero">
+            <div>
+                <h1>Robot Learning &amp; Interaction</h1>
+                <p class="lede">I study how people can teach robots new skills by showing them, and instruct them by speaking and gesturing.</p>
+                <div class="social">
+                    <a href="mailto:petr.vanc@cvut.cz">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2zm0 1.8v.2l8 5.3 8-5.3v-.2H4zm16 9.4a.2.2 0 0 0 .2-.2V9.8l-7.6 5a1 1 0 0 1-1.1 0l-7.5-5V17a.2.2 0 0 0 .2.2h15.6z"/></svg>
+                        Email
+                    </a>
+                    <a href="https://scholar.google.com/citations?user=hRu2ot4AAAAJ&amp;hl=en" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1.5 9 12 15 20.5 10.1V17H22V9L12 3zm-6.8 9.1V15c0 2.8 3.3 5 6.8 5s6.8-2.2 6.8-5v-2.9L12 16l-6.8-3.9z"/></svg>
+                        Google Scholar
+                    </a>
+                    <a href="https://github.com/petrvancjr" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.5 2 2 6.6 2 12.2c0 4.5 2.9 8.3 6.9 9.6.5.1.7-.2.7-.5v-1.9c-2.8.6-3.4-1.2-3.4-1.2-.4-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1.1 1.5 1.1.9 1.6 2.4 1.1 3 .9.1-.7.3-1.1.6-1.4-2.2-.3-4.5-1.1-4.5-5 0-1.1.4-2 1.1-2.8-.1-.3-.5-1.3.1-2.8 0 0 .9-.3 2.9 1.1a10 10 0 0 1 5.2 0c2-1.4 2.9-1.1 2.9-1.1.6 1.5.2 2.5.1 2.8.7.8 1.1 1.7 1.1 2.8 0 3.9-2.3 4.7-4.5 5 .4.3.7 1 .7 2v2.9c0 .3.2.6.7.5 4-1.3 6.9-5.1 6.9-9.6C22 6.6 17.5 2 12 2z"/></svg>
+                        GitHub
+                    </a>
+                    <a href="tel:+420723466823">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 2h3.1c.5 0 .9.4 1 .9l.5 3.6c.1.4-.1.9-.4 1.2L8.8 9.4a15.5 15.5 0 0 0 5.8 5.8l1.7-2c.3-.3.8-.5 1.2-.4l3.6.5c.5.1.9.5.9 1v3.1c0 .6-.4 1-.9 1.1-.7.1-1.4.2-2.1.2C10.1 18.7 5.3 13.9 5.3 8c0-.7.1-1.4.2-2.1.1-.5.5-.9 1.1-.9z"/></svg>
+                        +420 723 466 823
+                    </a>
                 </div>
             </div>
-        </aside>
+            <figure>
+                <img class="fig" src="img/instructing.jpg" width="1600" height="964" alt="Petr Vanc points at an object on a table while a robot arm waits for the instruction.">
+            </figure>
+        </section>
 
-        <section class="profile-content">
-            <header class="hero">
-                <p class="eyebrow">Ph.D. Student · CIIRC CTU</p>
-                <h1>Petr Vanc</h1>
+        <section class="block vision">
+            <span class="label">Vision</span>
+            <h2>Instructing a robot should feel like instructing a colleague</h2>
+            <p>Programming a robot still takes an expert. I want anyone to be able to teach a robot arm a table-top task by demonstrating it, and then direct it with the words and gestures they would use with a person. That means robots that fuse speech and hand gestures into a precise command, learn branching skills from a few demonstrations, and notice when a situation no longer matches what they were shown.</p>
+            <a class="arrow" href="research.html">Explore research</a>
+        </section>
 
-                <p class="lead">
-                    I am a Ph.D. student at the Czech Institute of Informatics, Robotics, and Cybernetics
-                    (CIIRC), Czech Technical University in Prague. My research focuses on interactive robot
-                    learning, hand and gesture-based communication, and perception methods for more natural
-                    human-robot collaboration.
-                </p>
-
-                <div class="contact-links">
-                    <a class="link-pill" href="mailto:petr.vanc@cvut.cz">
-                        <svg viewBox="0 0 24 24" aria-hidden="true">
-                            <path d="M4 6h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2zm0 1.8v.2l8 5.3 8-5.3v-.2H4zm16 9.4a.2.2 0 0 0 .2-.2V9.8l-7.6 5a1 1 0 0 1-1.1 0l-7.5-5V17a.2.2 0 0 0 .2.2h15.6z"/>
-                        </svg>
-                        <span>petr.vanc@cvut.cz</span>
-                    </a>
-
-                    <a class="link-pill" href="tel:+420723466823">
-                        <svg viewBox="0 0 24 24" aria-hidden="true">
-                            <path d="M6.6 2h3.1c.5 0 .9.4 1 .9l.5 3.6c.1.4-.1.9-.4 1.2L8.8 9.4a15.5 15.5 0 0 0 5.8 5.8l1.7-2c.3-.3.8-.5 1.2-.4l3.6.5c.5.1.9.5.9 1v3.1c0 .6-.4 1-.9 1.1-.7.1-1.4.2-2.1.2C10.1 18.7 5.3 13.9 5.3 8c0-.7.1-1.4.2-2.1.1-.5.5-.9 1.1-.9z"/>
-                        </svg>
-                        <span>+420 723 466 823</span>
-                    </a>
-
-                    <a class="link-pill" href="https://scholar.google.com/citations?user=hRu2ot4AAAAJ&hl=en" target="_blank" rel="noopener noreferrer">
-                        <svg viewBox="0 0 24 24" aria-hidden="true">
-                            <path d="M12 3 1.5 9 12 15 20.5 10.1V17H22V9L12 3zm-6.8 9.1V15c0 2.8 3.3 5 6.8 5s6.8-2.2 6.8-5v-2.9L12 16l-6.8-3.9z"/>
-                        </svg>
-                        <span>Google Scholar</span>
-                    </a>
-
-                    <a class="link-pill" href="https://github.com/petrvancjr" target="_blank" rel="noopener noreferrer">
-                        <svg viewBox="0 0 24 24" aria-hidden="true">
-                            <path d="M12 2C6.5 2 2 6.6 2 12.2c0 4.5 2.9 8.3 6.9 9.6.5.1.7-.2.7-.5v-1.9c-2.8.6-3.4-1.2-3.4-1.2-.4-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1.1 1.5 1.1.9 1.6 2.4 1.1 3 .9.1-.7.3-1.1.6-1.4-2.2-.3-4.5-1.1-4.5-5 0-1.1.4-2 1.1-2.8-.1-.3-.5-1.3.1-2.8 0 0 .9-.3 2.9 1.1a10 10 0 0 1 5.2 0c2-1.4 2.9-1.1 2.9-1.1.6 1.5.2 2.5.1 2.8.7.8 1.1 1.7 1.1 2.8 0 3.9-2.3 4.7-4.5 5 .4.3.7 1 .7 2v2.9c0 .3.2.6.7.5 4-1.3 6.9-5.1 6.9-9.6C22 6.6 17.5 2 12 2z"/>
-                        </svg>
-                        <span>GitHub</span>
-                    </a>
-                </div>
-            </header>
-
-            <section class="content-section">
-                <h2>Education</h2>
-                <ul class="clean-list">
-                    <li><strong>Ph.D. in Informatics</strong>, CIIRC CTU, Prague <span>2022–Present</span></li>
-                    <li><strong>Master's in Cybernetics and Robotics</strong>, CTU Prague <span>2019–2021</span></li>
-                    <li><strong>Bachelor's in Cybernetics and Robotics</strong>, CTU Prague <span>2016–2019</span></li>
-                </ul>
-            </section>
-
-            <section class="content-section">
-                <div class="section-heading">
-                    <h2>Selected Projects</h2>
-                </div>
-
-                
-                     <a class="project-card-link" href="http://imitrob.ciirc.cvut.cz/publications/seeandswitch/" target="_blank" rel="noopener noreferrer">
-			    <article class="project-card">
-				<div class="project-body">
-				    <span class="project-year">2026</span>
-				    <h3>See and Switch</h3>
-				    <p class="project-summary">Vision-based branching for interactive robot-skill programming.</p>
-				</div>
-			    </article>
-			</a>
-                    <a class="project-card-link" href="http://imitrob.ciirc.cvut.cz/publications/ilesia/" target="_blank" rel="noopener noreferrer">
-                    <article class="project-card">
-                        <div class="project-body">
-                            <span class="project-year">2025</span>
-                            <h3>ILeSiA</h3>
-                            <p class="project-summary">Interactive learning of robot situational awareness from camera input.</p>
-                        </div>
-                    </article>
-		    </a>
-		    <a class="project-card-link" href="http://imitrob.ciirc.cvut.cz/publications/chi23/" target="_blank" rel="noopener noreferrer">
-                    <article class="project-card">
-                        <div class="project-body">
-                             <span class="project-year">2023</span>
-                             <h3>Communicating Intent</h3>
-                            <p class="project-summary">A gesture pseudolanguage for conveying human intent to a robot.</p>
-                        </div>
-                    </article>
-                    </a>
-                
-            </section>
-
-            <section class="content-section">
-                <h2>Skills</h2>
-
-                <div class="skills-grid">
-                    <div class="skill-card">
-                        <h3>Programming</h3>
-                        <p>Python, ROS/ROS2, Linux, Git</p>
+        <section class="block">
+            <span class="label">I currently work across</span>
+            <div class="roles3">
+                <div class="r">
+                    <div class="logos">
+                        <a href="https://www.ciirc.cvut.cz/" target="_blank" rel="noopener"><img src="img/logos/ciirc.svg" alt="CIIRC CTU"></a>
+                        <a href="https://rop.ciirc.cvut.cz/" target="_blank" rel="noopener"><img src="img/logos/rop.png" alt="Robotic Perception Group"></a>
                     </div>
-
-                    <div class="skill-card">
-                        <h3>Robotics Platforms</h3>
-                        <p>Franka Emika Panda, KUKA iiwa, TIAGo Robot</p>
-                    </div>
-
-                    <div class="skill-card">
-                        <h3>Gesture & Sensing</h3>
-                        <p>Leap Motion Controller, Hi5 VR Glove, Intel RealSense D400 series</p>
-                    </div>
+                    <h3>Postdoctoral Researcher</h3>
+                    <p><a href="https://rop.ciirc.cvut.cz/" target="_blank" rel="noopener">Robotic Perception Group</a>, Prague</p>
                 </div>
-            </section>
-            
-            <!--<section class="content-section">
-            <h2>Events</h2>
-            <article class="project-card">
-            
-            <img class="photo" src="GESTURES.jpg" alt="visit_lab">
-            Lab visit and gesture control showcase by High School students
-            <img class="photo" src="WIFINA.png" alt="wifina">
-            Showcase gesture robot control in TV programme.
-            <img class="photo" src="ROMANDIC.jpg" alt="romandic">
-            Presenting ILeSiA project on ROMANDIC Winter School.
-            </section>-->
+                <div class="r">
+                    <div class="logos">
+                        <a href="https://roboprox.eu/" target="_blank" rel="noopener"><img src="img/logos/roboprox.png" alt="Roboprox"></a>
+                    </div>
+                    <h3>Human–Machine Collaboration</h3>
+                    <p>with <a href="https://www.robertbabuska.com/" target="_blank" rel="noopener">Prof. Robert Babuška</a></p>
+                </div>
+                <div class="r">
+                    <div class="logos">
+                        <a href="https://fel.cvut.cz/en" target="_blank" rel="noopener"><img src="img/logos/fee.svg" alt="Faculty of Electrical Engineering, CTU in Prague"></a>
+                    </div>
+                    <h3>Teaching</h3>
+                    <p>Bachelor courses in robotics</p>
+                </div>
+            </div>
         </section>
     </main>
+</div>
 </body>
 </html>

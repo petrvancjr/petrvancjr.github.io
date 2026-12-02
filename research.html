@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Research · Petr Vanc</title>
+    <meta name="description" content="Research of Petr Vanc: instructing robots with gestures and speech, learning conditional skills from demonstration, and human–robot collaboration.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..900&family=Schibsted+Grotesk:wght@400..900&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+    <header class="head">
+        <a class="brand" href="index.html">
+            <span class="who">Petr Vanc</span>
+            <span class="tag">Researcher at CIIRC CTU</span>
+        </a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="research.html" aria-current="page">Research</a>
+            <a href="bio.html">Bio</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="block first">
+            <span class="label">Research</span>
+            <h2 class="block-title">How should people teach and instruct robots?</h2>
+            <p class="lede">Robots that work next to people have to be easy to instruct. I look at table-top manipulation from the user’s side: how a non-expert shows a robot a new skill, corrects it when it fails, and directs it with the speech and gestures people already use with each other.</p>
+        </section>
+
+        <section class="block">
+            <span class="label">Three research directions</span>
+            <div class="terr">
+                <div class="row">
+                    <div class="txt">
+                        <span class="label accent">01 / Gestures and speech</span>
+                        <h3>How can hand gestures and spoken words become one precise robot command?</h3>
+                        <ul class="sub">
+                            <li><b>Gesture sentences.</b> Sequences of different gesture types that together convey intent to a robotic companion (IROS 2023).</li>
+                            <li><b>Gestures in context.</b> Interpreting gesture episodes using the scene, the task, and the user’s intent (ICRA 2023, RO-MAN 2023).</li>
+                            <li><b>Voice–gesture fusion.</b> Merging speech and gestures into structured manipulation commands that stay robust to noise, misalignment, and ambiguous references such as “this” (TransforMerger, ICAR 2025).</li>
+                        </ul>
+                    </div>
+                    <figure>
+                        <video class="fig" src="video/gestures.mp4" poster="video/gestures.jpg" width="1280" height="720" autoplay muted loop playsinline preload="metadata" aria-label="A hand performing static and dynamic gestures, recognised live by the gesture toolbox."></video>
+                        <figcaption class="cap">Static and dynamic hand gestures recognised in real time.</figcaption>
+                    </figure>
+                </div>
+
+                <div class="row flip">
+                    <div class="txt">
+                        <span class="label accent">02 / Learning from demonstration</span>
+                        <h3>How can a robot learn branching skills from a few demonstrations, and know when it is out of its depth?</h3>
+                        <ul class="sub">
+                            <li><b>Conditional skills.</b> See &amp; Switch represents a task as a graph of skill parts; an eye-in-hand camera picks the next part and flags novel situations that need a new demonstration (2026).</li>
+                            <li><b>Situational awareness.</b> ILeSiA learns from camera input to recognise faults during a demonstrated skill, so failures can be caught before they happen (RA-L 2025, with TU Delft).</li>
+                            <li><b>Recovery.</b> Corrections given during execution by kinesthetic teaching, joystick, or hand gestures.</li>
+                        </ul>
+                    </div>
+                    <figure>
+                        <video class="fig" src="video/see-and-switch.mp4" poster="video/see-and-switch.jpg" width="1280" height="720" autoplay muted loop playsinline preload="metadata" aria-label="See and Switch: a user demonstrates a recovery for an unexpected obstacle, and next time the robot recovers on its own."></video>
+                        <figcaption class="cap">See &amp; Switch: the user demonstrates a recovery once, and next time the robot recovers on its own.</figcaption>
+                    </figure>
+                </div>
+
+                <div class="row">
+                    <div class="txt">
+                        <span class="label accent">03 / Collaboration in practice</span>
+                        <h3>Robots that share real workspaces and homes with people</h3>
+                        <ul class="sub">
+                            <li><b>Household robots.</b> Intuitive collaboration with household robots in everyday settings (iChores, IEEE RA-P 2026).</li>
+                            <li><b>Scheduling and reactivity.</b> Online scheduling and reactive behaviours for effective human–robot collaboration (RSS 2023 workshop).</li>
+                            <li><b>Handover.</b> 5th in the qualification round of the <a href="https://abhimanyubhowmik.github.io/rgmc26/" target="_blank" rel="noopener">Robotic Handover Challenge</a> at ICRA 2026, Vienna, with a reactive solution and a custom-designed gripper.</li>
+                        </ul>
+                    </div>
+                    <figure>
+                        <video class="fig" src="video/handover.mp4" poster="video/handover.jpg" width="1024" height="576" autoplay muted loop playsinline preload="metadata" aria-label="A person hands an object to a robot arm across a table."></video>
+                        <figcaption class="cap">A handover attempt from our Robotic Handover Challenge entry.</figcaption>
+                    </figure>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="block">
+            <span class="label">Publications</span>
+            <ul class="record">
+                <li><span class="y">2026</span><span><a href="http://imitrob.ciirc.cvut.cz/publications/seeandswitch/" target="_blank" rel="noopener">See and Switch: Vision-Based Branching for Interactive Robot-Skill Programming</a><span class="v">arXiv:2603.08057</span></span></li>
+                <li><span class="y">2026</span><span><a href="https://ieeexplore.ieee.org/document/11454540" target="_blank" rel="noopener">iChores: Intuitive Collaboration with Household Robots in Everyday Settings</a><span class="v">IEEE Robotics and Automation Practice (RA-P)</span></span></li>
+                <li><span class="y">2025</span><span><a href="https://ieeexplore.ieee.org/document/11130915" target="_blank" rel="noopener">ILeSiA: Interactive Learning of Robot Situational Awareness from Camera Input</a><span class="v">IEEE Robotics and Automation Letters (RA-L), with TU Delft</span></span></li>
+                <li><span class="y">2025</span><span><a href="https://ieeexplore.ieee.org/document/11338743" target="_blank" rel="noopener">Probabilistic Reasoner Integrating Multiple Gestures and Language Instructions to Control a Sequential Action Execution in a Humanoid Robot</a><span class="v">IEEE ICAR</span></span></li>
+                <li><span class="y">2025</span><span><a href="https://arxiv.org/abs/2504.01708" target="_blank" rel="noopener">TransforMerger: Transformer-based Voice-Gesture Fusion for Robust Human-Robot Communication</a><span class="v">arXiv:2504.01708</span></span></li>
+                <li><span class="y">2024</span><span><a href="http://imitrob.ciirc.cvut.cz/publications/mm24/" target="_blank" rel="noopener">Tell and Show: Combining Multiple Modalities to Communicate Manipulation Tasks to a Robot</a><span class="v">arXiv:2404.01702</span></span></li>
+                <li><span class="y">2023</span><span><a href="https://ieeexplore.ieee.org/document/10341944" target="_blank" rel="noopener">Communicating Human Intent to a Robotic Companion by Multi-Type Gesture Sentences</a><span class="v">IROS 2023, Detroit</span></span></li>
+                <li><span class="y">2023</span><span><a href="https://ieeexplore.ieee.org/document/10161308" target="_blank" rel="noopener">Context-Aware Robot Control Using Gesture Episodes</a><span class="v">ICRA 2023, London</span></span></li>
+                <li><span class="y">2023</span><span><a href="https://drive.google.com/file/d/1OJDRBbmk3JOASojjXwyJlYfto7_tvmWE/view?usp=sharing" target="_blank" rel="noopener">Ontological Context for Gesture Interpretation</a><span class="v">IEEE RO-MAN 2023, Busan</span></span></li>
+                <li><span class="y">2023</span><span><a href="https://openreview.net/forum?id=F6G3_MP8aB" target="_blank" rel="noopener">Online Scheduling and Reactive Behaviors for Effective Human-Robot Collaboration</a><span class="v">RSS 2023 Workshop, Daegu</span></span></li>
+                <li><span class="y">2023</span><span>Context-Aware Robot Control Using User Intent Estimation from Purposeful Hand Gestures<span class="v">Computer Vision Winter Workshop (CVWW)</span></span></li>
+                <li><span class="y">2022</span><span><a href="http://behrens-jan.de/wp-content/uploads/Probabilistic_Gesture_Toolbox_ICRA_WS.pdf" target="_blank" rel="noopener">Controlling Robotic Manipulations via Bimanual Gesture Sequences</a><span class="v">ICRA 2022 Workshop, Philadelphia</span></span></li>
+            </ul>
+        </section>
+
+        <section class="block grid2">
+            <div>
+                <span class="label">Software</span>
+                <ul class="links">
+                    <li><a href="https://github.com/imitrob/teleop_gesture_toolbox" target="_blank" rel="noopener">Teleoperation gesture toolbox</a></li>
+                    <li><a href="https://github.com/imitrob/nocode_robot_programming" target="_blank" rel="noopener">No-code robot programming</a></li>
+                    <li><a href="https://github.com/imitrob/franka_hri" target="_blank" rel="noopener">Robot arm control via natural language and hand gestures</a></li>
+                    <li><a href="https://github.com/imitrob/franka_learning_from_demonstrations_ros2" target="_blank" rel="noopener">Learning from demonstrations (ROS 2)</a></li>
+                </ul>
+            </div>
+            <div>
+                <span class="label">Elsewhere</span>
+                <ul class="links">
+                    <li><a class="arrow" href="https://scholar.google.com/citations?user=hRu2ot4AAAAJ&amp;hl=en" target="_blank" rel="noopener">All publications on Google Scholar</a></li>
+                    <li><a class="arrow" href="https://github.com/petrvancjr" target="_blank" rel="noopener">Code on GitHub</a></li>
+                </ul>
+            </div>
+        </section>
+    </main>
+</div>
+</body>
+</html>
